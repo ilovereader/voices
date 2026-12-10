@@ -1,62 +1,51 @@
-# Piper Voices — Licenses & Attributions
+# Offline AI Voices — Licenses & Attributions (100% Non-GPL)
 
-All voices in this catalog are verified commercial-safe open-source models
-according to `OHF-Voice/piper1-gpl/docs/COMMERCIAL_USE.md`.
-Each `.zip` archive includes the voice's original `MODEL_CARD`.
+All voices in this catalog are 100% commercial-safe, non-GPL open-source models
+(Apache 2.0 / MIT / CC0 / CC BY 4.0) running on `sherpa-onnx` v2.0+ (Apache 2.0).
 
-| Voice ID | Language | Display Name | License | Required Attribution |
-| --- | --- | --- | --- | --- |
-| `ar_JO-clartts-medium` | `ar_JO` | Kareem (ClArTTS) | CC BY 4.0 | ClArTTS dataset — CC BY 4.0 |
-| `bg_BG-dimitar-medium` | `bg_BG` | Dimitar | CC0 | None |
-| `cs_CZ-jirka-medium` | `cs_CZ` | Jirka | CC0 + CC BY 4.0 (base) | Base model trained on Hi-Fi Multi-Speaker English TTS dataset (Cori Samuel, reader 92) — CC BY 4.0 (https://www.openslr.org/109/) |
-| `de_DE-kerstin-medium` | `de_DE` | Kerstin | CC0 + CC BY 4.0 (base) | Base model trained on Hi-Fi Multi-Speaker English TTS dataset (Cori Samuel, reader 92) — CC BY 4.0 (https://www.openslr.org/109/) |
-| `de_DE-thorsten-medium` | `de_DE` | Thorsten | CC0 | None |
-| `el_GR-rapunzelina-medium` | `el_GR` | Rapunzelina | CC0 | None |
-| `en_GB-alba-medium` | `en_GB` | Alba | CC BY 4.0 | Alba dataset (CC BY 4.0); Base model trained on Hi-Fi Multi-Speaker English TTS dataset (Cori Samuel, reader 92) — CC BY 4.0 (https://www.openslr.org/109/) |
-| `en_GB-cori-high` | `en_GB` | Cori (High) | Public Domain | None |
-| `en_GB-cori-medium` | `en_GB` | Cori | CC BY 4.0 | Base model trained on Hi-Fi Multi-Speaker English TTS dataset (Cori Samuel, reader 92) — CC BY 4.0 (https://www.openslr.org/109/) |
-| `en_GB-jenny_dioco-medium` | `en_GB` | Jenny (Dioco) | Custom + CC BY 4.0 (base) | Jenny (Dioco) dataset (commercial use permitted, must be named 'Jenny' / 'Jenny (Dioco)'); Base model trained on Hi-Fi Multi-Speaker English TTS dataset (Cori Samuel, reader 92) — CC BY 4.0 (https://www.openslr.org/109/) |
-| `en_US-joe-medium` | `en_US` | Joe | CC0 | None |
-| `en_US-john-medium` | `en_US` | John | Public Domain | None |
-| `en_US-kathleen-medium` | `en_US` | Kathleen | CC0 + CC BY 4.0 (base) | Base model trained on Hi-Fi Multi-Speaker English TTS dataset (Cori Samuel, reader 92) — CC BY 4.0 (https://www.openslr.org/109/) |
-| `en_US-kristin-medium` | `en_US` | Kristin | Public Domain | None |
-| `en_US-ljspeech-high` | `en_US` | LJ Speech (High) | Public Domain | None |
-| `en_US-ljspeech-medium` | `en_US` | LJ Speech | Public Domain | None |
-| `en_US-mike-medium` | `en_US` | Mike | CC0 | None |
-| `en_US-norman-medium` | `en_US` | Norman | Public Domain | None |
-| `en_US-sam-medium` | `en_US` | Sam | Apache 2.0 | Sam dataset — Apache 2.0 (keep license notice from MODEL_CARD) |
-| `es_ES-davefx-medium` | `es_ES` | DaveFX | CC0 | None |
-| `eu_ES-antton-medium` | `eu_ES` | Antton | CC BY 4.0 | Itzune Antton dataset & HiTZ (Aholab) — CC BY 4.0 / Apache 2.0 |
-| `eu_ES-maider-medium` | `eu_ES` | Maider | CC BY 4.0 | Itzune Maider dataset & HiTZ (Aholab) (CC BY 4.0 / Apache 2.0); Base model trained on Hi-Fi Multi-Speaker English TTS dataset (Cori Samuel, reader 92) — CC BY 4.0 (https://www.openslr.org/109/) |
-| `fi_FI-harri-medium` | `fi_FI` | Harri | CC0 | None |
-| `fr_FR-siwis-medium` | `fr_FR` | Siwis | CC BY 4.0 | SIWIS French Speech Synthesis Database (CC BY 4.0); Base model trained on Hi-Fi Multi-Speaker English TTS dataset (Cori Samuel, reader 92) — CC BY 4.0 (https://www.openslr.org/109/) |
-| `hu_HU-anna-medium` | `hu_HU` | Anna | CC0 + CC BY 4.0 (base) | Base model trained on Hi-Fi Multi-Speaker English TTS dataset (Cori Samuel, reader 92) — CC BY 4.0 (https://www.openslr.org/109/) |
-| `hu_HU-berta-medium` | `hu_HU` | Berta | CC0 + CC BY 4.0 (base) | Base model trained on Hi-Fi Multi-Speaker English TTS dataset (Cori Samuel, reader 92) — CC BY 4.0 (https://www.openslr.org/109/) |
-| `hu_HU-imre-medium` | `hu_HU` | Imre | CC0 | None |
-| `it_IT-paola-medium` | `it_IT` | Paola | CC0 + CC BY 4.0 (base) | Base model trained on Hi-Fi Multi-Speaker English TTS dataset (Cori Samuel, reader 92) — CC BY 4.0 (https://www.openslr.org/109/) |
-| `it_IT-serena-high` | `it_IT` | Serena (High) | CC BY 4.0 | Serena Italian dataset — CC BY 4.0 |
-| `it_IT-serena-medium` | `it_IT` | Serena | CC BY 4.0 | Serena Italian dataset — CC BY 4.0 |
-| `ne_NP-chitwan-medium` | `ne_NP` | Chitwan | CC0 | None |
-| `nl_BE-flemishguy-medium` | `nl_BE` | Flemish Guy | CC0 | None |
-| `nl_BE-nathalie-medium` | `nl_BE` | Nathalie | CC0 + CC BY 4.0 (base) | Base model trained on Hi-Fi Multi-Speaker English TTS dataset (Cori Samuel, reader 92) — CC BY 4.0 (https://www.openslr.org/109/) |
-| `nl_BE-rdh-medium` | `nl_BE` | RDH | CC0 | None |
-| `nl_NL-alex-medium` | `nl_NL` | Alex | CC0 | None |
-| `nl_NL-pim-medium` | `nl_NL` | Pim | CC0 | None |
-| `nl_NL-ronnie-medium` | `nl_NL` | Ronnie | CC0 | None |
-| `no_NO-nvcc-medium` | `no_NO` | NVCC | CC0 | None |
-| `no_NO-talesyntese-medium` | `no_NO` | Talesyntese | CC0 | None |
-| `pl_PL-darkman-medium` | `pl_PL` | Darkman | CC0 | None |
-| `pl_PL-gosia-medium` | `pl_PL` | Gosia | CC0 + CC BY 4.0 (base) | Base model trained on Hi-Fi Multi-Speaker English TTS dataset (Cori Samuel, reader 92) — CC BY 4.0 (https://www.openslr.org/109/) |
-| `pl_PL-mc_speech-medium` | `pl_PL` | MC Speech | CC0 | None |
-| `pt_BR-cadu-medium` | `pt_BR` | Cadu | CC0 | None |
-| `pt_BR-faber-medium` | `pt_BR` | Faber | CC0 + CC BY 4.0 (base) | Base model trained on Hi-Fi Multi-Speaker English TTS dataset (Cori Samuel, reader 92) — CC BY 4.0 (https://www.openslr.org/109/) |
-| `pt_BR-jeff-medium` | `pt_BR` | Jeff | CC0 | None |
-| `pt_PT-tugao-medium` | `pt_PT` | Tugão | CC0 + CC BY 4.0 (base) | Base model trained on Hi-Fi Multi-Speaker English TTS dataset (Cori Samuel, reader 92) — CC BY 4.0 (https://www.openslr.org/109/) |
-| `ro_RO-mihai-medium` | `ro_RO` | Mihai | CC0 | None |
-| `ru_RU-denis-medium` | `ru_RU` | Denis | CC0 | None |
-| `ru_RU-dmitri-medium` | `ru_RU` | Dmitri | CC0 + CC BY 4.0 (base) | Base model trained on Hi-Fi Multi-Speaker English TTS dataset (Cori Samuel, reader 92) — CC BY 4.0 (https://www.openslr.org/109/) |
-| `sk_SK-lili-medium` | `sk_SK` | Lili | CC0 + CC BY 4.0 (base) | Base model trained on Hi-Fi Multi-Speaker English TTS dataset (Cori Samuel, reader 92) — CC BY 4.0 (https://www.openslr.org/109/) |
-| `sv_SE-nst-medium` | `sv_SE` | NST | CC0 | None |
-| `uk_UA-lada-medium` | `uk_UA` | Lada | Apache 2.0 + CC BY 4.0 (base) | Lada dataset (Apache 2.0); Base model trained on Hi-Fi Multi-Speaker English TTS dataset (Cori Samuel, reader 92) — CC BY 4.0 (https://www.openslr.org/109/) |
-| `vi_VN-vais1000-medium` | `vi_VN` | VAIS-1000 | CC BY 4.0 | VAIS-1000 dataset (CC BY 4.0); Base model trained on Hi-Fi Multi-Speaker English TTS dataset (Cori Samuel, reader 92) — CC BY 4.0 (https://www.openslr.org/109/) |
-| `zh_CN-chaowen-medium` | `zh_CN` | Chaowen | CC0 + CC BY 4.0 (base) | Base model trained on Hi-Fi Multi-Speaker English TTS dataset (Cori Samuel, reader 92) — CC BY 4.0 (https://www.openslr.org/109/) |
+| Voice ID | Engine | Language | Display Name | License | Required Attribution |
+| --- | --- | --- | --- | --- | --- |
+| `bg_BG-dimitar-medium` | `piper` | `bg_BG` | Dimitar | CC0 | None |
+| `cs_CZ-jirka-medium` | `piper` | `cs_CZ` | Jirka | CC0 + CC BY 4.0 (base) | Base model trained on Hi-Fi Multi-Speaker English TTS dataset (Cori Samuel, reader 92) — CC BY 4.0 (https://www.openslr.org/109/) |
+| `de_DE-kerstin-medium` | `piper` | `de_DE` | Kerstin | CC0 + CC BY 4.0 (base) | Base model trained on Hi-Fi Multi-Speaker English TTS dataset (Cori Samuel, reader 92) — CC BY 4.0 (https://www.openslr.org/109/) |
+| `de_DE-thorsten-medium` | `piper` | `de_DE` | Thorsten | CC0 | None |
+| `el_GR-rapunzelina-medium` | `piper` | `el_GR` | Rapunzelina | CC0 | None |
+| `kokoro_en_gb_alice` | `kokoro` | `en_GB` | Alice | Apache 2.0 | Kokoro-82M (hexgrad / sherpa-onnx) — Apache 2.0 |
+| `kokoro_en_gb_daniel` | `kokoro` | `en_GB` | Daniel | Apache 2.0 | Kokoro-82M (hexgrad / sherpa-onnx) — Apache 2.0 |
+| `kokoro_en_gb_emma` | `kokoro` | `en_GB` | Emma | Apache 2.0 | Kokoro-82M (hexgrad / sherpa-onnx) — Apache 2.0 |
+| `kokoro_en_gb_george` | `kokoro` | `en_GB` | George | Apache 2.0 | Kokoro-82M (hexgrad / sherpa-onnx) — Apache 2.0 |
+| `kokoro_en_gb_lewis` | `kokoro` | `en_GB` | Lewis | Apache 2.0 | Kokoro-82M (hexgrad / sherpa-onnx) — Apache 2.0 |
+| `kokoro_en_gb_lily` | `kokoro` | `en_GB` | Lily | Apache 2.0 | Kokoro-82M (hexgrad / sherpa-onnx) — Apache 2.0 |
+| `kokoro_en_us_adam` | `kokoro` | `en_US` | Adam | Apache 2.0 | Kokoro-82M (hexgrad / sherpa-onnx) — Apache 2.0 |
+| `kokoro_en_us_bella` | `kokoro` | `en_US` | Bella | Apache 2.0 | Kokoro-82M (hexgrad / sherpa-onnx) — Apache 2.0 |
+| `kokoro_en_us_fenrir` | `kokoro` | `en_US` | Fenrir | Apache 2.0 | Kokoro-82M (hexgrad / sherpa-onnx) — Apache 2.0 |
+| `kokoro_en_us_heart` | `kokoro` | `en_US` | Heart | Apache 2.0 | Kokoro-82M (hexgrad / sherpa-onnx) — Apache 2.0 |
+| `kokoro_en_us_michael` | `kokoro` | `en_US` | Michael | Apache 2.0 | Kokoro-82M (hexgrad / sherpa-onnx) — Apache 2.0 |
+| `kokoro_en_us_nicole` | `kokoro` | `en_US` | Nicole | Apache 2.0 | Kokoro-82M (hexgrad / sherpa-onnx) — Apache 2.0 |
+| `kokoro_en_us_sarah` | `kokoro` | `en_US` | Sarah | Apache 2.0 | Kokoro-82M (hexgrad / sherpa-onnx) — Apache 2.0 |
+| `kokoro_en_us_sky` | `kokoro` | `en_US` | Sky | Apache 2.0 | Kokoro-82M (hexgrad / sherpa-onnx) — Apache 2.0 |
+| `kokoro_es_es_alex` | `kokoro` | `es_ES` | Alex | Apache 2.0 | Kokoro-82M (hexgrad / sherpa-onnx) — Apache 2.0 |
+| `kokoro_es_es_dora` | `kokoro` | `es_ES` | Dora | Apache 2.0 | Kokoro-82M (hexgrad / sherpa-onnx) — Apache 2.0 |
+| `fi_FI-harri-medium` | `piper` | `fi_FI` | Harri | CC0 | None |
+| `hu_HU-anna-medium` | `piper` | `hu_HU` | Anna | CC0 + CC BY 4.0 (base) | Base model trained on Hi-Fi Multi-Speaker English TTS dataset (Cori Samuel, reader 92) — CC BY 4.0 (https://www.openslr.org/109/) |
+| `hu_HU-imre-medium` | `piper` | `hu_HU` | Imre | CC0 | None |
+| `kokoro_it_it_nicola` | `kokoro` | `it_IT` | Nicola | Apache 2.0 | Kokoro-82M (hexgrad / sherpa-onnx) — Apache 2.0 |
+| `kokoro_it_it_sara` | `kokoro` | `it_IT` | Sara | Apache 2.0 | Kokoro-82M (hexgrad / sherpa-onnx) — Apache 2.0 |
+| `nl_BE-nathalie-medium` | `piper` | `nl_BE` | Nathalie | CC0 + CC BY 4.0 (base) | Base model trained on Hi-Fi Multi-Speaker English TTS dataset (Cori Samuel, reader 92) — CC BY 4.0 (https://www.openslr.org/109/) |
+| `nl_NL-alex-medium` | `piper` | `nl_NL` | Alex | CC0 | None |
+| `no_NO-talesyntese-medium` | `piper` | `no_NO` | Talesyntese | CC0 | None |
+| `pl_PL-darkman-medium` | `piper` | `pl_PL` | Darkman | CC0 | None |
+| `pl_PL-gosia-medium` | `piper` | `pl_PL` | Gosia | CC0 + CC BY 4.0 (base) | Base model trained on Hi-Fi Multi-Speaker English TTS dataset (Cori Samuel, reader 92) — CC BY 4.0 (https://www.openslr.org/109/) |
+| `kokoro_pt_br_alex` | `kokoro` | `pt_BR` | Alex (BR) | Apache 2.0 | Kokoro-82M (hexgrad / sherpa-onnx) — Apache 2.0 |
+| `kokoro_pt_br_dora` | `kokoro` | `pt_BR` | Dora (BR) | Apache 2.0 | Kokoro-82M (hexgrad / sherpa-onnx) — Apache 2.0 |
+| `pt_PT-tugao-medium` | `piper` | `pt_PT` | Tugão | CC0 + CC BY 4.0 (base) | Base model trained on Hi-Fi Multi-Speaker English TTS dataset (Cori Samuel, reader 92) — CC BY 4.0 (https://www.openslr.org/109/) |
+| `ro_RO-mihai-medium` | `piper` | `ro_RO` | Mihai | CC0 | None |
+| `ru_RU-denis-medium` | `piper` | `ru_RU` | Denis | CC0 | None |
+| `ru_RU-dmitri-medium` | `piper` | `ru_RU` | Dmitri | CC0 + CC BY 4.0 (base) | Base model trained on Hi-Fi Multi-Speaker English TTS dataset (Cori Samuel, reader 92) — CC BY 4.0 (https://www.openslr.org/109/) |
+| `sk_SK-lili-medium` | `piper` | `sk_SK` | Lili | CC0 + CC BY 4.0 (base) | Base model trained on Hi-Fi Multi-Speaker English TTS dataset (Cori Samuel, reader 92) — CC BY 4.0 (https://www.openslr.org/109/) |
+| `sv_SE-nst-medium` | `piper` | `sv_SE` | NST | CC0 | None |
+| `uk_UA-lada-medium` | `piper` | `uk_UA` | Lada | Apache 2.0 + CC BY 4.0 (base) | Lada dataset (Apache 2.0); Base model trained on Hi-Fi Multi-Speaker English TTS dataset (Cori Samuel, reader 92) — CC BY 4.0 (https://www.openslr.org/109/) |
+| `kokoro_zh_cn_xiaobei` | `kokoro` | `zh_CN` | Xiaobei | Apache 2.0 | Kokoro-82M (hexgrad / sherpa-onnx) — Apache 2.0 |
+| `kokoro_zh_cn_xiaoni` | `kokoro` | `zh_CN` | Xiaoni | Apache 2.0 | Kokoro-82M (hexgrad / sherpa-onnx) — Apache 2.0 |
+| `kokoro_zh_cn_yunjian` | `kokoro` | `zh_CN` | Yunjian | Apache 2.0 | Kokoro-82M (hexgrad / sherpa-onnx) — Apache 2.0 |
+| `kokoro_zh_cn_yunxi` | `kokoro` | `zh_CN` | Yunxi | Apache 2.0 | Kokoro-82M (hexgrad / sherpa-onnx) — Apache 2.0 |
