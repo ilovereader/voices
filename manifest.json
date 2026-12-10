@@ -5,7 +5,7 @@
   "premiumQualities": [
     "high"
   ],
-  "updatedAt": "2026-12-10T21:17:15Z",
+  "updatedAt": "2026-12-10T22:02:01Z",
   "voiceCount": 44,
   "voices": [
     {
@@ -176,10 +176,10 @@
       "sha256": "74d3ea3311ca0c9fb1c15b9cbb56d309bef946445d876533cfd5de7b875e4bc7",
       "githubZipUrl": "https://github.com/ilovereader/voices/releases/download/v1.0/kokoro-int8-multi-lang-v1_0.zip",
       "r2ZipPath": "voices/kokoro-int8-multi-lang-v1_0.zip",
-      "sampleFile": null,
-      "sampleSizeBytes": 0,
-      "githubSampleUrl": null,
-      "r2SamplePath": null,
+      "sampleFile": "samples/kokoro_en_gb_alice.m4a",
+      "sampleSizeBytes": 50438,
+      "githubSampleUrl": "https://github.com/ilovereader/voices/releases/download/v1.0/kokoro_en_gb_alice.m4a",
+      "r2SamplePath": "voices/samples/kokoro_en_gb_alice.m4a",
       "updatedAt": "2026-12-10T21:17:15Z"
     },
     {
@@ -205,10 +205,10 @@
       "sha256": "74d3ea3311ca0c9fb1c15b9cbb56d309bef946445d876533cfd5de7b875e4bc7",
       "githubZipUrl": "https://github.com/ilovereader/voices/releases/download/v1.0/kokoro-int8-multi-lang-v1_0.zip",
       "r2ZipPath": "voices/kokoro-int8-multi-lang-v1_0.zip",
-      "sampleFile": null,
-      "sampleSizeBytes": 0,
-      "githubSampleUrl": null,
-      "r2SamplePath": null,
+      "sampleFile": "samples/kokoro_en_gb_daniel.m4a",
+      "sampleSizeBytes": 46908,
+      "githubSampleUrl": "https://github.com/ilovereader/voices/releases/download/v1.0/kokoro_en_gb_daniel.m4a",
+      "r2SamplePath": "voices/samples/kokoro_en_gb_daniel.m4a",
       "updatedAt": "2026-12-10T21:17:15Z"
     },
     {
@@ -234,10 +234,10 @@
       "sha256": "74d3ea3311ca0c9fb1c15b9cbb56d309bef946445d876533cfd5de7b875e4bc7",
       "githubZipUrl": "https://github.com/ilovereader/voices/releases/download/v1.0/kokoro-int8-multi-lang-v1_0.zip",
       "r2ZipPath": "voices/kokoro-int8-multi-lang-v1_0.zip",
-      "sampleFile": null,
-      "sampleSizeBytes": 0,
-      "githubSampleUrl": null,
-      "r2SamplePath": null,
+      "sampleFile": "samples/kokoro_en_gb_emma.m4a",
+      "sampleSizeBytes": 46144,
+      "githubSampleUrl": "https://github.com/ilovereader/voices/releases/download/v1.0/kokoro_en_gb_emma.m4a",
+      "r2SamplePath": "voices/samples/kokoro_en_gb_emma.m4a",
       "updatedAt": "2026-12-10T21:17:15Z"
     },
     {
@@ -263,10 +263,10 @@
       "sha256": "74d3ea3311ca0c9fb1c15b9cbb56d309bef946445d876533cfd5de7b875e4bc7",
       "githubZipUrl": "https://github.com/ilovereader/voices/releases/download/v1.0/kokoro-int8-multi-lang-v1_0.zip",
       "r2ZipPath": "voices/kokoro-int8-multi-lang-v1_0.zip",
-      "sampleFile": null,
-      "sampleSizeBytes": 0,
-      "githubSampleUrl": null,
-      "r2SamplePath": null,
+      "sampleFile": "samples/kokoro_en_gb_george.m4a",
+      "sampleSizeBytes": 52143,
+      "githubSampleUrl": "https://github.com/ilovereader/voices/releases/download/v1.0/kokoro_en_gb_george.m4a",
+      "r2SamplePath": "voices/samples/kokoro_en_gb_george.m4a",
       "updatedAt": "2026-12-10T21:17:15Z"
     },
     {
@@ -292,10 +292,10 @@
       "sha256": "74d3ea3311ca0c9fb1c15b9cbb56d309bef946445d876533cfd5de7b875e4bc7",
       "githubZipUrl": "https://github.com/ilovereader/voices/releases/download/v1.0/kokoro-int8-multi-lang-v1_0.zip",
       "r2ZipPath": "voices/kokoro-int8-multi-lang-v1_0.zip",
-      "sampleFile": null,
-      "sampleSizeBytes": 0,
-      "githubSampleUrl": null,
-      "r2SamplePath": null,
+      "sampleFile": "samples/kokoro_en_gb_lewis.m4a",
+      "sampleSizeBytes": 49427,
+      "githubSampleUrl": "https://github.com/ilovereader/voices/releases/download/v1.0/kokoro_en_gb_lewis.m4a",
+      "r2SamplePath": "voices/samples/kokoro_en_gb_lewis.m4a",
       "updatedAt": "2026-12-10T21:17:15Z"
     },
     {
@@ -321,10 +321,10 @@
       "sha256": "74d3ea3311ca0c9fb1c15b9cbb56d309bef946445d876533cfd5de7b875e4bc7",
       "githubZipUrl": "https://github.com/ilovereader/voices/releases/download/v1.0/kokoro-int8-multi-lang-v1_0.zip",
       "r2ZipPath": "voices/kokoro-int8-multi-lang-v1_0.zip",
-      "sampleFile": null,
-      "sampleSizeBytes": 0,
-      "githubSampleUrl": null,
-      "r2SamplePath": null,
+      "sampleFile": "samples/kokoro_en_gb_lily.m4a",
+      "sampleSizeBytes": 49266,
+      "githubSampleUrl": "https://github.com/ilovereader/voices/releases/download/v1.0/kokoro_en_gb_lily.m4a",
+      "r2SamplePath": "voices/samples/kokoro_en_gb_lily.m4a",
       "updatedAt": "2026-12-10T21:17:15Z"
     },
     {
@@ -350,10 +350,10 @@
       "sha256": "74d3ea3311ca0c9fb1c15b9cbb56d309bef946445d876533cfd5de7b875e4bc7",
       "githubZipUrl": "https://github.com/ilovereader/voices/releases/download/v1.0/kokoro-int8-multi-lang-v1_0.zip",
       "r2ZipPath": "voices/kokoro-int8-multi-lang-v1_0.zip",
-      "sampleFile": null,
-      "sampleSizeBytes": 0,
-      "githubSampleUrl": null,
-      "r2SamplePath": null,
+      "sampleFile": "samples/kokoro_en_us_adam.m4a",
+      "sampleSizeBytes": 42940,
+      "githubSampleUrl": "https://github.com/ilovereader/voices/releases/download/v1.0/kokoro_en_us_adam.m4a",
+      "r2SamplePath": "voices/samples/kokoro_en_us_adam.m4a",
       "updatedAt": "2026-12-10T21:17:15Z"
     },
     {
@@ -379,10 +379,10 @@
       "sha256": "74d3ea3311ca0c9fb1c15b9cbb56d309bef946445d876533cfd5de7b875e4bc7",
       "githubZipUrl": "https://github.com/ilovereader/voices/releases/download/v1.0/kokoro-int8-multi-lang-v1_0.zip",
       "r2ZipPath": "voices/kokoro-int8-multi-lang-v1_0.zip",
-      "sampleFile": null,
-      "sampleSizeBytes": 0,
-      "githubSampleUrl": null,
-      "r2SamplePath": null,
+      "sampleFile": "samples/kokoro_en_us_bella.m4a",
+      "sampleSizeBytes": 47061,
+      "githubSampleUrl": "https://github.com/ilovereader/voices/releases/download/v1.0/kokoro_en_us_bella.m4a",
+      "r2SamplePath": "voices/samples/kokoro_en_us_bella.m4a",
       "updatedAt": "2026-12-10T21:17:15Z"
     },
     {
@@ -408,10 +408,10 @@
       "sha256": "74d3ea3311ca0c9fb1c15b9cbb56d309bef946445d876533cfd5de7b875e4bc7",
       "githubZipUrl": "https://github.com/ilovereader/voices/releases/download/v1.0/kokoro-int8-multi-lang-v1_0.zip",
       "r2ZipPath": "voices/kokoro-int8-multi-lang-v1_0.zip",
-      "sampleFile": null,
-      "sampleSizeBytes": 0,
-      "githubSampleUrl": null,
-      "r2SamplePath": null,
+      "sampleFile": "samples/kokoro_en_us_fenrir.m4a",
+      "sampleSizeBytes": 47400,
+      "githubSampleUrl": "https://github.com/ilovereader/voices/releases/download/v1.0/kokoro_en_us_fenrir.m4a",
+      "r2SamplePath": "voices/samples/kokoro_en_us_fenrir.m4a",
       "updatedAt": "2026-12-10T21:17:15Z"
     },
     {
@@ -437,10 +437,10 @@
       "sha256": "74d3ea3311ca0c9fb1c15b9cbb56d309bef946445d876533cfd5de7b875e4bc7",
       "githubZipUrl": "https://github.com/ilovereader/voices/releases/download/v1.0/kokoro-int8-multi-lang-v1_0.zip",
       "r2ZipPath": "voices/kokoro-int8-multi-lang-v1_0.zip",
-      "sampleFile": null,
-      "sampleSizeBytes": 0,
-      "githubSampleUrl": null,
-      "r2SamplePath": null,
+      "sampleFile": "samples/kokoro_en_us_heart.m4a",
+      "sampleSizeBytes": 45191,
+      "githubSampleUrl": "https://github.com/ilovereader/voices/releases/download/v1.0/kokoro_en_us_heart.m4a",
+      "r2SamplePath": "voices/samples/kokoro_en_us_heart.m4a",
       "updatedAt": "2026-12-10T21:17:15Z"
     },
     {
@@ -466,10 +466,10 @@
       "sha256": "74d3ea3311ca0c9fb1c15b9cbb56d309bef946445d876533cfd5de7b875e4bc7",
       "githubZipUrl": "https://github.com/ilovereader/voices/releases/download/v1.0/kokoro-int8-multi-lang-v1_0.zip",
       "r2ZipPath": "voices/kokoro-int8-multi-lang-v1_0.zip",
-      "sampleFile": null,
-      "sampleSizeBytes": 0,
-      "githubSampleUrl": null,
-      "r2SamplePath": null,
+      "sampleFile": "samples/kokoro_en_us_michael.m4a",
+      "sampleSizeBytes": 47512,
+      "githubSampleUrl": "https://github.com/ilovereader/voices/releases/download/v1.0/kokoro_en_us_michael.m4a",
+      "r2SamplePath": "voices/samples/kokoro_en_us_michael.m4a",
       "updatedAt": "2026-12-10T21:17:15Z"
     },
     {
@@ -495,10 +495,10 @@
       "sha256": "74d3ea3311ca0c9fb1c15b9cbb56d309bef946445d876533cfd5de7b875e4bc7",
       "githubZipUrl": "https://github.com/ilovereader/voices/releases/download/v1.0/kokoro-int8-multi-lang-v1_0.zip",
       "r2ZipPath": "voices/kokoro-int8-multi-lang-v1_0.zip",
-      "sampleFile": null,
-      "sampleSizeBytes": 0,
-      "githubSampleUrl": null,
-      "r2SamplePath": null,
+      "sampleFile": "samples/kokoro_en_us_nicole.m4a",
+      "sampleSizeBytes": 59385,
+      "githubSampleUrl": "https://github.com/ilovereader/voices/releases/download/v1.0/kokoro_en_us_nicole.m4a",
+      "r2SamplePath": "voices/samples/kokoro_en_us_nicole.m4a",
       "updatedAt": "2026-12-10T21:17:15Z"
     },
     {
@@ -524,10 +524,10 @@
       "sha256": "74d3ea3311ca0c9fb1c15b9cbb56d309bef946445d876533cfd5de7b875e4bc7",
       "githubZipUrl": "https://github.com/ilovereader/voices/releases/download/v1.0/kokoro-int8-multi-lang-v1_0.zip",
       "r2ZipPath": "voices/kokoro-int8-multi-lang-v1_0.zip",
-      "sampleFile": null,
-      "sampleSizeBytes": 0,
-      "githubSampleUrl": null,
-      "r2SamplePath": null,
+      "sampleFile": "samples/kokoro_en_us_sarah.m4a",
+      "sampleSizeBytes": 44280,
+      "githubSampleUrl": "https://github.com/ilovereader/voices/releases/download/v1.0/kokoro_en_us_sarah.m4a",
+      "r2SamplePath": "voices/samples/kokoro_en_us_sarah.m4a",
       "updatedAt": "2026-12-10T21:17:15Z"
     },
     {
@@ -553,10 +553,10 @@
       "sha256": "74d3ea3311ca0c9fb1c15b9cbb56d309bef946445d876533cfd5de7b875e4bc7",
       "githubZipUrl": "https://github.com/ilovereader/voices/releases/download/v1.0/kokoro-int8-multi-lang-v1_0.zip",
       "r2ZipPath": "voices/kokoro-int8-multi-lang-v1_0.zip",
-      "sampleFile": null,
-      "sampleSizeBytes": 0,
-      "githubSampleUrl": null,
-      "r2SamplePath": null,
+      "sampleFile": "samples/kokoro_en_us_sky.m4a",
+      "sampleSizeBytes": 43727,
+      "githubSampleUrl": "https://github.com/ilovereader/voices/releases/download/v1.0/kokoro_en_us_sky.m4a",
+      "r2SamplePath": "voices/samples/kokoro_en_us_sky.m4a",
       "updatedAt": "2026-12-10T21:17:15Z"
     },
     {
@@ -582,10 +582,10 @@
       "sha256": "74d3ea3311ca0c9fb1c15b9cbb56d309bef946445d876533cfd5de7b875e4bc7",
       "githubZipUrl": "https://github.com/ilovereader/voices/releases/download/v1.0/kokoro-int8-multi-lang-v1_0.zip",
       "r2ZipPath": "voices/kokoro-int8-multi-lang-v1_0.zip",
-      "sampleFile": null,
-      "sampleSizeBytes": 0,
-      "githubSampleUrl": null,
-      "r2SamplePath": null,
+      "sampleFile": "samples/kokoro_es_es_alex.m4a",
+      "sampleSizeBytes": 20562,
+      "githubSampleUrl": "https://github.com/ilovereader/voices/releases/download/v1.0/kokoro_es_es_alex.m4a",
+      "r2SamplePath": "voices/samples/kokoro_es_es_alex.m4a",
       "updatedAt": "2026-12-10T21:17:15Z"
     },
     {
@@ -611,10 +611,10 @@
       "sha256": "74d3ea3311ca0c9fb1c15b9cbb56d309bef946445d876533cfd5de7b875e4bc7",
       "githubZipUrl": "https://github.com/ilovereader/voices/releases/download/v1.0/kokoro-int8-multi-lang-v1_0.zip",
       "r2ZipPath": "voices/kokoro-int8-multi-lang-v1_0.zip",
-      "sampleFile": null,
-      "sampleSizeBytes": 0,
-      "githubSampleUrl": null,
-      "r2SamplePath": null,
+      "sampleFile": "samples/kokoro_es_es_dora.m4a",
+      "sampleSizeBytes": 19174,
+      "githubSampleUrl": "https://github.com/ilovereader/voices/releases/download/v1.0/kokoro_es_es_dora.m4a",
+      "r2SamplePath": "voices/samples/kokoro_es_es_dora.m4a",
       "updatedAt": "2026-12-10T21:17:15Z"
     },
     {
@@ -727,10 +727,10 @@
       "sha256": "74d3ea3311ca0c9fb1c15b9cbb56d309bef946445d876533cfd5de7b875e4bc7",
       "githubZipUrl": "https://github.com/ilovereader/voices/releases/download/v1.0/kokoro-int8-multi-lang-v1_0.zip",
       "r2ZipPath": "voices/kokoro-int8-multi-lang-v1_0.zip",
-      "sampleFile": null,
-      "sampleSizeBytes": 0,
-      "githubSampleUrl": null,
-      "r2SamplePath": null,
+      "sampleFile": "samples/kokoro_it_it_nicola.m4a",
+      "sampleSizeBytes": 19411,
+      "githubSampleUrl": "https://github.com/ilovereader/voices/releases/download/v1.0/kokoro_it_it_nicola.m4a",
+      "r2SamplePath": "voices/samples/kokoro_it_it_nicola.m4a",
       "updatedAt": "2026-12-10T21:17:15Z"
     },
     {
@@ -756,10 +756,10 @@
       "sha256": "74d3ea3311ca0c9fb1c15b9cbb56d309bef946445d876533cfd5de7b875e4bc7",
       "githubZipUrl": "https://github.com/ilovereader/voices/releases/download/v1.0/kokoro-int8-multi-lang-v1_0.zip",
       "r2ZipPath": "voices/kokoro-int8-multi-lang-v1_0.zip",
-      "sampleFile": null,
-      "sampleSizeBytes": 0,
-      "githubSampleUrl": null,
-      "r2SamplePath": null,
+      "sampleFile": "samples/kokoro_it_it_sara.m4a",
+      "sampleSizeBytes": 19710,
+      "githubSampleUrl": "https://github.com/ilovereader/voices/releases/download/v1.0/kokoro_it_it_sara.m4a",
+      "r2SamplePath": "voices/samples/kokoro_it_it_sara.m4a",
       "updatedAt": "2026-12-10T21:17:15Z"
     },
     {
@@ -930,10 +930,10 @@
       "sha256": "74d3ea3311ca0c9fb1c15b9cbb56d309bef946445d876533cfd5de7b875e4bc7",
       "githubZipUrl": "https://github.com/ilovereader/voices/releases/download/v1.0/kokoro-int8-multi-lang-v1_0.zip",
       "r2ZipPath": "voices/kokoro-int8-multi-lang-v1_0.zip",
-      "sampleFile": null,
-      "sampleSizeBytes": 0,
-      "githubSampleUrl": null,
-      "r2SamplePath": null,
+      "sampleFile": "samples/kokoro_pt_br_alex.m4a",
+      "sampleSizeBytes": 24711,
+      "githubSampleUrl": "https://github.com/ilovereader/voices/releases/download/v1.0/kokoro_pt_br_alex.m4a",
+      "r2SamplePath": "voices/samples/kokoro_pt_br_alex.m4a",
       "updatedAt": "2026-12-10T21:17:15Z"
     },
     {
@@ -959,10 +959,10 @@
       "sha256": "74d3ea3311ca0c9fb1c15b9cbb56d309bef946445d876533cfd5de7b875e4bc7",
       "githubZipUrl": "https://github.com/ilovereader/voices/releases/download/v1.0/kokoro-int8-multi-lang-v1_0.zip",
       "r2ZipPath": "voices/kokoro-int8-multi-lang-v1_0.zip",
-      "sampleFile": null,
-      "sampleSizeBytes": 0,
-      "githubSampleUrl": null,
-      "r2SamplePath": null,
+      "sampleFile": "samples/kokoro_pt_br_dora.m4a",
+      "sampleSizeBytes": 24024,
+      "githubSampleUrl": "https://github.com/ilovereader/voices/releases/download/v1.0/kokoro_pt_br_dora.m4a",
+      "r2SamplePath": "voices/samples/kokoro_pt_br_dora.m4a",
       "updatedAt": "2026-12-10T21:17:15Z"
     },
     {
@@ -1191,10 +1191,10 @@
       "sha256": "74d3ea3311ca0c9fb1c15b9cbb56d309bef946445d876533cfd5de7b875e4bc7",
       "githubZipUrl": "https://github.com/ilovereader/voices/releases/download/v1.0/kokoro-int8-multi-lang-v1_0.zip",
       "r2ZipPath": "voices/kokoro-int8-multi-lang-v1_0.zip",
-      "sampleFile": null,
-      "sampleSizeBytes": 0,
-      "githubSampleUrl": null,
-      "r2SamplePath": null,
+      "sampleFile": "samples/kokoro_zh_cn_xiaobei.m4a",
+      "sampleSizeBytes": 54456,
+      "githubSampleUrl": "https://github.com/ilovereader/voices/releases/download/v1.0/kokoro_zh_cn_xiaobei.m4a",
+      "r2SamplePath": "voices/samples/kokoro_zh_cn_xiaobei.m4a",
       "updatedAt": "2026-12-10T21:17:15Z"
     },
     {
@@ -1220,10 +1220,10 @@
       "sha256": "74d3ea3311ca0c9fb1c15b9cbb56d309bef946445d876533cfd5de7b875e4bc7",
       "githubZipUrl": "https://github.com/ilovereader/voices/releases/download/v1.0/kokoro-int8-multi-lang-v1_0.zip",
       "r2ZipPath": "voices/kokoro-int8-multi-lang-v1_0.zip",
-      "sampleFile": null,
-      "sampleSizeBytes": 0,
-      "githubSampleUrl": null,
-      "r2SamplePath": null,
+      "sampleFile": "samples/kokoro_zh_cn_xiaoni.m4a",
+      "sampleSizeBytes": 47868,
+      "githubSampleUrl": "https://github.com/ilovereader/voices/releases/download/v1.0/kokoro_zh_cn_xiaoni.m4a",
+      "r2SamplePath": "voices/samples/kokoro_zh_cn_xiaoni.m4a",
       "updatedAt": "2026-12-10T21:17:15Z"
     },
     {
@@ -1249,10 +1249,10 @@
       "sha256": "74d3ea3311ca0c9fb1c15b9cbb56d309bef946445d876533cfd5de7b875e4bc7",
       "githubZipUrl": "https://github.com/ilovereader/voices/releases/download/v1.0/kokoro-int8-multi-lang-v1_0.zip",
       "r2ZipPath": "voices/kokoro-int8-multi-lang-v1_0.zip",
-      "sampleFile": null,
-      "sampleSizeBytes": 0,
-      "githubSampleUrl": null,
-      "r2SamplePath": null,
+      "sampleFile": "samples/kokoro_zh_cn_yunjian.m4a",
+      "sampleSizeBytes": 48168,
+      "githubSampleUrl": "https://github.com/ilovereader/voices/releases/download/v1.0/kokoro_zh_cn_yunjian.m4a",
+      "r2SamplePath": "voices/samples/kokoro_zh_cn_yunjian.m4a",
       "updatedAt": "2026-12-10T21:17:15Z"
     },
     {
@@ -1278,10 +1278,10 @@
       "sha256": "74d3ea3311ca0c9fb1c15b9cbb56d309bef946445d876533cfd5de7b875e4bc7",
       "githubZipUrl": "https://github.com/ilovereader/voices/releases/download/v1.0/kokoro-int8-multi-lang-v1_0.zip",
       "r2ZipPath": "voices/kokoro-int8-multi-lang-v1_0.zip",
-      "sampleFile": null,
-      "sampleSizeBytes": 0,
-      "githubSampleUrl": null,
-      "r2SamplePath": null,
+      "sampleFile": "samples/kokoro_zh_cn_yunxi.m4a",
+      "sampleSizeBytes": 43675,
+      "githubSampleUrl": "https://github.com/ilovereader/voices/releases/download/v1.0/kokoro_zh_cn_yunxi.m4a",
+      "r2SamplePath": "voices/samples/kokoro_zh_cn_yunxi.m4a",
       "updatedAt": "2026-12-10T21:17:15Z"
     }
   ]
