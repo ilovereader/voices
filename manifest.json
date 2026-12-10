@@ -1,7 +1,7 @@
 {
   "version": 1,
   "releaseTag": "v1.0",
-  "updatedAt": "2026-12-10T17:56:16Z",
+  "updatedAt": "2026-12-10T18:43:41Z",
   "voiceCount": 54,
   "voices": [
     {
@@ -205,7 +205,7 @@
       "gender": "female",
       "quality": "high",
       "sampleRate": 22050,
-      "tier": "free",
+      "tier": "premium",
       "license": "Public Domain",
       "requiresAttribution": false,
       "attribution": "",
@@ -394,7 +394,7 @@
       "gender": "female",
       "quality": "high",
       "sampleRate": 22050,
-      "tier": "free",
+      "tier": "premium",
       "license": "Public Domain",
       "requiresAttribution": false,
       "attribution": "",
@@ -772,7 +772,7 @@
       "gender": "female",
       "quality": "high",
       "sampleRate": 22050,
-      "tier": "free",
+      "tier": "premium",
       "license": "CC BY 4.0",
       "requiresAttribution": true,
       "attribution": "Serena Italian dataset — CC BY 4.0",
@@ -1462,5 +1462,9 @@
       "r2SamplePath": "voices/samples/zh_CN-chaowen-medium.mp3",
       "updatedAt": "2026-12-10T17:54:55Z"
     }
+  ],
+  "freeVoiceLimit": 1,
+  "premiumQualities": [
+    "high"
   ]
 }
